@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    padding: 10px;
+    background-color: #f8f8f8;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr); 
+    grid-template-rows: repeat(10, 50px); 
+    gap: 8px;
+    max-width: 900px; 
+    margin: 20px auto;
+}
+
+.grid-item {
+    background-color: olivedrab;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.5em;
+    font-weight: bold;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.box-1 { grid-column: 1; grid-row: 1 / span 10; }
+.box-2 { grid-column: 2; grid-row: 1 / span 6; }
+.box-3 { grid-column: 2; grid-row: 7 / span 4; }
+.box-4 { grid-column: 3; grid-row: 1 / span 4; }
+.box-5 { grid-column: 3; grid-row: 5 / span 3; }
+.box-6 { grid-column: 3; grid-row: 8 / span 3; }
+.box-7 { grid-column: 4; grid-row: 1 / span 3; }
+.box-8 { grid-column: 4; grid-row: 4 / span 3; }
+.box-9 { grid-column: 4; grid-row: 7 / span 2; }
+.box-10 { grid-column: 4; grid-row: 9 / span 2; }
+.box-11 { grid-column: 5; grid-row: 1 / span 2; }
+.box-12 { grid-column: 5; grid-row: 3 / span 2; }
+.box-13 { grid-column: 5; grid-row: 5 / span 2; }
+.box-14 { grid-column: 5; grid-row: 7 / span 2; }
+.box-15 { grid-column: 5; grid-row: 9 / span 1; }
+.box-16 { grid-column: 5; grid-row: 10 / span 1; }
+.box-17 { grid-column: 6; grid-row: 1 / span 1; }
+.box-18 { grid-column: 6; grid-row: 2 / span 1; }
+.box-19 { grid-column: 6; grid-row: 3 / span 1; }
+.box-20 { grid-column: 6; grid-row: 4 / span 1; }
+.box-21 { grid-column: 6; grid-row: 5 / span 1; }
+.box-22 { grid-column: 6; grid-row: 6 / span 1; }
+.box-23 { grid-column: 6; grid-row: 7 / span 1; }
+.box-24 { grid-column: 6; grid-row: 8 / span 1; }
+.box-25 { grid-column: 6; grid-row: 9 / span 1; }
+.box-26 { grid-column: 6; grid-row: 10 / span 1; }
+.box-27 { grid-column: 7; grid-row: 1 / span 1; }
+.box-28 { grid-column: 7; grid-row: 2 / span 1; }

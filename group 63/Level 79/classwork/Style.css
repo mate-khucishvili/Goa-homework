@@ -1,0 +1,33 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parent{
+    width: 500px;
+    height: 500px;
+    display: grid;
+    grid-template-rows: 20% 20% 20% 20% 20%;
+    grid-template-columns:20% 20% 20% 20% 20%;
+    gap: 10px;
+}
+
+#friends{
+    border-width: 1.5px;
+    border-style: solid;
+    border-color: rgb(0, 0, 0);
+}
+
+.div-1{
+    background-color: aqua;
+    grid-column-start: 1;
+    grid-column-start: 2;
+}
