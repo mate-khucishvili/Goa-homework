@@ -1,0 +1,22 @@
+body {
+    margin: 0;
+    background: #2e63ff;
+    overflow: hidden;
+}
+
+.ball {
+    width: 200px;
+    height: 200px;
+    background: #e3bb8a;
+    border-radius: 50%;
+    position: absolute;
+    left: 50%;
+    top: 120%;
+    transform: translateX(-50%);
+    animation: upMove 4s infinite linear;
+}
+
+@keyframes upMove {
+    from { top: 120%; }
+    to { top: -250px; }
+}
