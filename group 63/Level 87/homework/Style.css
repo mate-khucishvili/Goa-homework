@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f8f1ee;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+.left {
+    padding: 80px 70px;
+    background: linear-gradient(135deg, #fff 60%, #f6e8e4 100%);
+}
+
+.logo {
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: #333;
+    margin-bottom: 120px;
+}
+
+.logo span {
+    color: #e8a7a1;
+}
+
+h1 {
+    font-size: 60px;
+    line-height: 1.1;
+    margin-bottom: 30px;
+}
+
+h1 span {
+    font-weight: 300;
+    color: #c9a6a0;
+    display: block;
+    letter-spacing: 6px;
+}
+
+p {
+    color: #9a8f8c;
+    max-width: 420px;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+.email-box {
+    display: flex;
+    max-width: 420px;
+    background: #fff;
+    border-radius: 40px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.email-box input {
+    flex: 1;
+    padding: 18px 25px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+}
+
+.email-box button {
+    width: 70px;
+    border: none;
+    background: linear-gradient(135deg, #f2a7a1, #e18b85);
+    color: #fff;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+
+.right {
+    background: url('hero-desktop.jpg') center/cover no-repeat;
+}
+
+@media (max-width: 900px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+
+    .right {
+        display: none;
+    }
+}
